@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <h2>Weather Information</h2>
+    <input type="text" placeholder="Enter city name" id="city">
+    <!-- calls a function on button click -->
+    <button onclick="getWeather()">Search</button>
+    <button onclick="resetApp()">Reset</button>
+
+
+    <div id="result">
+        <h3 id="temperature"></h3>
+        <p id="description"></p>
+        <p id="humidity"></p>
+        <p id="wind"></p>
+    </div>
+    
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
